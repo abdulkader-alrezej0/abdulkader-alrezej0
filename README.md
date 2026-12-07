@@ -1,6 +1,6 @@
-# Abdulkader Alrezej
+# Abdulkader Alrezej <img src="./assets/turkish-flag.svg" width="30" height="20" alt="Flag of Turkey">
 
-🇹🇷 I'm Turkish, with Syrian roots. I specialize in C and C++. I'm particularly interested in how networking works inside the Linux kernel and in building tools for OpenWrt and MikroTik RouterOS.
+I specialize in C and C++. I'm particularly interested in how networking works inside the Linux kernel and in building tools for OpenWrt and MikroTik RouterOS.
 
 ## Featured project
 
