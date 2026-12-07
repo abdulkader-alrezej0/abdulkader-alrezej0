@@ -1,4 +1,4 @@
-# Abdulkader Alrezej <img src="./assets/turkish-flag.svg" width="30" height="20" alt="Flag of Turkey">
+# Abdulkader Alrezej <img src="./assets/turkish-flag.svg" width="30" height="20" alt="Flag of Turkey"> <img src="./assets/syrian-flag.svg" width="30" height="20" alt="Flag of Syria">
 
 I specialize in C and C++. I'm particularly interested in how networking works inside the Linux kernel and in building tools for OpenWrt and MikroTik RouterOS.
 
